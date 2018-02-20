@@ -20,3 +20,34 @@ Classes use `u(".class")`
 #### IDs
 
 IDs use `u("#id")`
+
+#### Tags
+
+For tags, you just type the tag name: `u("tag")`
+
+#### Element Nodes
+
+To create headless element nodes, like `document.createElement()`, enter the raw HTML: `u("<p>hello</p>")`
+
+**Note:** Use `u(element).add(elementNode)` to add headless nodes as children
+#### Objects
+You can trick UltraLangScript into thinking an object as an element by putting the object in as a selector. For example, `u(window).on("load")` tricks it into thinking that the window is an element and can have events. In this case, window can actually have events.
+### Arrays
+You can also input an array of elements as a selector
+
+### Using CSS Selectors
+By default, UltraLangScript uses it's own selectors. To use CSS complex selectors, input `document.querySelector(selector)` as your selector. For example: `u(document.querySelector("p + div > nav"))`
+
+**Note:** This only selects the first instance. For example, if you have this HTML:
+```html
+<p>hello</p>
+<p>world</p>
+```
+This code returns both elements:
+```javascript
+u("p")
+```
+But this only returns the first paragraph:
+```javascript
+u(document.querySelector("p"))
+```
