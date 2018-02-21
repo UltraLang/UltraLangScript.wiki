@@ -51,3 +51,5 @@ But this only returns the first paragraph:
 ```javascript
 u(document.querySelector("p"))
 ```
+### Conflict
+If you have multiple JS libraries that have a `u()` function, `new UltraLang()` does the same exact thing as `u()`
