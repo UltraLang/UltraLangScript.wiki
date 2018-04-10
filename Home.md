@@ -4,6 +4,10 @@ Welcome to UltraLangScript! UltraLangScript is a JavaScript library built for ru
 
 There currently isn't a hosted version of UltraLangScript, so you will need to host your own. Download [main.js](https://github.com/UltraLang/UltraLangScript/blob/master/main.js) to your server and link it with a `script` tag.
 
+You can also use this link from @kyleplo 's free service:
+
+`http://test.kyleplo.com/api/github/rawfile.php?user=UltraLang&repo=UltraLangScript&branch=master&path=main.js`
+
 ### Basic Syntax
 
 The basic syntax is easy to learn. Every UltraLangScript command starts with `u(selector)` and then has more after it. For example:
